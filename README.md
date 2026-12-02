@@ -124,26 +124,6 @@ Confidence: 94.5%
 
 ## Project Structure
 
-```text
-ai-slop-detector/
-│
-├── dataset/
-│   └── data.csv
-│
-├── models/
-│   └── trained_model/
-│
-├── src/
-│   ├── preprocess.py
-│   ├── train.py
-│   ├── evaluate.py
-│   └── predict.py
-│
-├── main.py
-├── requirements.txt
-├── README.md
-└── .gitignore
-```
 ## Limitations
 
 - AI detection is not always reliable.
