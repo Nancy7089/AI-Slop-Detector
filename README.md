@@ -4,3 +4,56 @@ An NLP-based machine learning project that detects whether a piece of text is wr
 
 The project uses a fine-tuned BERT model to classify text into two categories: **Human-Written** and **AI-Generated**.
 
+## Overview
+
+With the increasing use of AI tools such as ChatGPT and other LLMs, distinguishing human-written content from AI-generated text has become more challenging.
+
+AI Slop Detector aims to explore this problem using Natural Language Processing (NLP) and Transformer-based models.
+
+The project follows a machine learning pipeline that includes dataset preparation, text preprocessing, model fine-tuning, and evaluation.
+
+## Features
+
+- Detects human-written and AI-generated text.
+- Uses a BERT-based text classification model.
+- Fine-tunes the model using LoRA for efficient training.
+- Processes text and generates classification results.
+- Evaluates model performance using standard ML metrics.
+
+## Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Hugging Face | Dataset and model management |
+| BERT | Text classification |
+| PyTorch | Deep learning framework |
+| LoRA / PEFT | Parameter-efficient fine-tuning |
+| Scikit-learn | Model evaluation |
+| Pandas | Dataset processing |
+
+## Project Workflow
+
+1. **Dataset Collection**  
+   Collect human-written paragraphs and AI-generated versions of similar text.
+
+2. **Data Preprocessing**  
+   Clean, organize, and prepare the text data for training.
+
+3. **Model Development**  
+   Load a pre-trained BERT model and configure it for binary text classification.
+
+4. **Fine-Tuning with LoRA**  
+   Train lightweight adapter layers while keeping most of the original model frozen.
+
+5. **Model Evaluation**  
+   Evaluate the model using accuracy, precision, recall, and F1-score.
+
+6. **Prediction**  
+   Provide text as input and predict whether it is human-written or AI-generated.
+
+
+
+## Disclaimer
+
+This project is developed for educational and research purposes. AI-generated text detection is an evolving area of research, and the model's predictions should be interpreted with caution.
