@@ -52,6 +52,100 @@ The project follows a machine learning pipeline that includes dataset preparatio
 6. **Prediction**  
    Provide text as input and predict whether it is human-written or AI-generated.
 
+## Model
+
+The project uses:
+
+- Base Model: `bert-base-cased`
+- Task: Binary Text Classification
+- Fine-Tuning: LoRA (Low-Rank Adaptation)
+- Output Classes:
+  - `0` – Human-Written
+  - `1` – AI-Generated
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/your-username/ai-slop-detector.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd ai-slop-detector
+```
+
+Create a virtual environment:
+
+```bash
+python -m venv venv
+```
+
+Activate the environment:
+
+**Windows:**
+```bash
+venv\Scripts\activate
+```
+
+**Linux / macOS:**
+```bash
+source venv/bin/activate
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Usage
+
+Run the main application:
+
+```bash
+python main.py
+```
+
+Enter a text paragraph to check its classification.
+
+Example output:
+
+```text
+Input: Your text goes here.
+
+Prediction: AI-Generated
+Confidence: 94.5%
+```
+
+*Example output only. Actual predictions and confidence scores depend on the trained model.*
+
+## Project Structure
+
+```text
+ai-slop-detector/
+│
+├── dataset/
+│   └── data.csv
+│
+├── models/
+│   └── trained_model/
+│
+├── src/
+│   ├── preprocess.py
+│   ├── train.py
+│   ├── evaluate.py
+│   └── predict.py
+│
+├── main.py
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
+
+
 
 
 ## Disclaimer
