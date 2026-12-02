@@ -144,8 +144,21 @@ ai-slop-detector/
 ├── README.md
 └── .gitignore
 ```
+## Limitations
 
+- AI detection is not always reliable.
+- Human-edited AI content can be difficult to classify.
+- Model performance depends on the quality and diversity of training data.
+- A model trained on limited text sources may not generalize well to other writing styles.
+- Predictions should not be treated as definitive proof of AI-generated content.
 
+## Future Improvements
+
+- Expand the dataset with diverse writing styles and AI models.
+- Improve detection accuracy and generalization.
+- Build a web interface for real-time text detection.
+- Support longer documents and paragraph-level analysis.
+- Compare different transformer-based classification models.
 
 
 ## Disclaimer
